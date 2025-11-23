@@ -1,0 +1,5 @@
+Welcome to the OAS wiki! OAS (AKA Oromotor Asymmetry System) is a neurolinguistic and phonetic tool to computationally model oromotor movement and compare those measurements to an audio analysis using [Pareselmouth](https://parselmouth.readthedocs.io/en/stable/). I have attempted to make use of OAS as intuitive as possible by making a comprehensive command-line-interface (CLI). 
+
+OAS has a wide range of uses. Mainly, however, it can be used to observe and study motor-speech disorders. OAS is designed to capture and ideally differntiate between CAS (Childhood Apraxia of Speech), Dysarthria, and Stuttering. More general research uses include examples like motor planning, fine motor control, expressivity of speech. Furthermore, through the use of a stateful project system, OAS can track the development of speech. This is useful in studies where tracking how intervention affects L1/L2 acquisition is needed.
+
+This Wiki is not complete, and neither is OAS. However, I will update both as the project develops. 
