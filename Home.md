@@ -1,4 +1,4 @@
-Welcome to the MOSAIC wiki! MOSAIC(AKA Motor-Oral, Speech Analysis, and Integrated Computation) is an articulatory phonetics program, designed to correlate articulatory movement with a praat analysis [Pareselmouth](https://parselmouth.readthedocs.io/en/stable/). I have attempted to make use of OAS as intuitive as possible by making a comprehensive command-line-interface (CLI). 
+Welcome to the MOSAIC wiki! MOSAIC(AKA Motor-Oral, Speech Analysis, and Integrated Computation) is an articulatory phonetics program, designed to correlate articulatory movement with a praat analysis [Pareselmouth](https://parselmouth.readthedocs.io/en/stable/). MOSAIC has quite a lot of features for analyzing articulation, and this wiki will cover every feature that MOSAIC has, how to use those features, and how to interpret them. 
 
-OAS has a wide range of uses. Mainly, however, it can be used to observe and study motor-speech disorders. OAS is designed to capture and ideally differntiate between CAS (Childhood Apraxia of Speech), Dysarthria, and Stuttering. More general research uses include examples like motor planning, fine motor control, expressivity of speech. Furthermore, through the use of a stateful project system, OAS can track the development of speech. This is useful in studies where tracking how intervention affects L1/L2 acquisition is needed.
+
 
