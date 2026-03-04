@@ -6,7 +6,9 @@ MOSAIC is broken up into x units (or tiles if you will).
 * UMD/Drivers - The Universal Measurement Data Structure (UMD) uses drivers to format all common Electromagnetic Articulography devices and video-based facial tracking software in to the same columnbar base data file. 
 * Data Cleaning - Within the UMD code sits some data cleaning logic which centers your coordinates around 0,0,0 (or 0,0 for 2d data) and corrects for head rotation.
 * Core Measurements - This calculates core metrics which are essential for in depth analysis on articulation. This includes Euclidean distances of points, angles, curvature, and area. 
-* 
+* Complex Measurements - Complex measurements provide in depth analysis into articulation, such as observing what part of the lips round the fastest during vowels, or the jerk of tongue curvature during retroflex articulation. 
+* Data Scaling- Using temporal measurements, MOSAIC can artificially scale your tracking sample rate. This is to priorities speech data and create a rich kinematic profile. 
+* Praat Analysis 
 
 
 
