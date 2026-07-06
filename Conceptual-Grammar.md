@@ -1,0 +1,1 @@
+MOSAIC runs through a stateful Read Eval Print Loop (REPL) Command Line Interface (CLI), even when using the graphical interface (GUI). In this section, we explain how the MOSAIC engine connects to its GUI, and how MOSAIC is stateful. 
