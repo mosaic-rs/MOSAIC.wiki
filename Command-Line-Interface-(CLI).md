@@ -1,0 +1,1 @@
+This page breaks down how to use the Command Line Interface (CLI) for MOSAIC, which can make using the software far more efficient then using the GUI.
