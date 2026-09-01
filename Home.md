@@ -9,9 +9,9 @@ MOSAIC is developed in a module system, with the following making up MOSAIC as o
 
 * Core Measurements - Core measurements are calculated per frame and include the following: coordinate distances (from centre or other coordinates), coordinate angles (theta & phi, from centre or other coordinates), cubic bezier curve coefficients through singular value decomposition, curve area. All core measurement modules are coordinate blind and are controlled using a driver or CLI input.
 
-* Complex Measurements - Complex measurements provide in depth analysis into articulation, such as observing what part of the lips round the fastest during vowels, or the jerk of tongue curvature during retroflex articulation. 
+* Complex Measurements - Complex measurements extrapolate core measurements through the dimension of time. An example is calculating the rate of separation between two coordinates. It calculates first, second, and third derivatives of coordinates (and angles), points (t) along a curve, and area.
 
-* Data Scaling- Using temporal measurements, MOSAIC can artificially scale your tracking sample rate. This is to priorities speech data and create a rich kinematic profile. 
+* Data Scaling- MOSAIC uses SVD to interpolate articulatory data for segmentation purposes. Interpolated data carries an inherent increase of uncertainty and can not crated artefact's which the initial data lacked (i.e. disfluency which the initial tracking method did not capture). 
 
 * Praat Analysis - MOSAIC uses Parselmouth, a python API to use the Praat software for speech analysis. 
 
